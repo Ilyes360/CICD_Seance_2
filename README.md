@@ -43,3 +43,17 @@ Depuis la racine du projet:
 
 - Test Django: verifie l'endpoint `/` (healthcheck)
 - Test Flask: verifie l'endpoint `/health` via `test_client`
+- Tests utilitaires:
+  - `capitilizer`: normalisation de casse + validation d'entree
+  - `average`: moyenne arrondie a 2 decimales + gestion des cas limites
+  - `slugify`: transformation d'un texte en slug URL (minuscules, espaces entre mots -> `-`, suppression des caracteres speciaux)
+  - `clamp`: limitation d'une valeur numerique entre une borne min et max
+
+## Utilitaires disponibles
+
+Le fichier `src/utils.py` contient les fonctions:
+
+- `capitilizer(text)`
+- `average(numbers)`
+- `slugify(text)`
+- `clamp(value, min_value, max_value)`
