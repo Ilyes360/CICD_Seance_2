@@ -48,6 +48,10 @@ Depuis la racine du projet:
   - `average`: moyenne arrondie a 2 decimales + gestion des cas limites
   - `slugify`: transformation d'un texte en slug URL (minuscules, espaces entre mots -> `-`, suppression des caracteres speciaux)
   - `clamp`: limitation d'une valeur numerique entre une borne min et max
+- Tests validateurs:
+  - `is_valid_email`: verification d'un format email minimal
+  - `isValidPassword`: verification des regles de complexite et retour des erreurs cumulees
+  - `isValidAge`: verification d'un age entier entre 0 et 150
 
 ## Utilitaires disponibles
 
@@ -57,3 +61,11 @@ Le fichier `src/utils.py` contient les fonctions:
 - `average(numbers)`
 - `slugify(text)`
 - `clamp(value, min_value, max_value)`
+
+## Validateurs disponibles
+
+Le fichier `src/validator.py` contient les fonctions:
+
+- `is_valid_email(value) -> bool`
+- `isValidPassword(value) -> {"valid": bool, "errors": list[str]}`
+- `isValidAge(value) -> bool`
